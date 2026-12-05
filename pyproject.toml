@@ -3,6 +3,7 @@ name = "ai-guardrails-pii-firewall"
 version = "0.1.0"
 description = "Ultra-low-latency LLM security proxy, GDPR PII pseudonymization, and jailbreak firewall"
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.110.0",
